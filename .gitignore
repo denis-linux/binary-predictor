@@ -1,3 +1,6 @@
 *.crypto-state.json
 *.crypto-state.json.tmp
 __pycache__/
+
+ternary_search_state*.json*
+/ternary_search_report*.json
