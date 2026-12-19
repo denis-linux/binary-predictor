@@ -1,0 +1,63 @@
+{
+  "scan": {
+    "z": 4.065863991822648,
+    "t": 18224,
+    "w": 64,
+    "name": "transitions",
+    "left": 0.359375,
+    "right": 0.71875
+  },
+  "permutations": 199,
+  "exceed": 76,
+  "p": 0.385,
+  "lags": [
+    {
+      "lag": 242,
+      "quarters": [
+        -0.01775786835359694,
+        -0.04229422243810789,
+        -0.011161091206039295,
+        -0.01802791051725449
+      ]
+    },
+    {
+      "lag": 694,
+      "quarters": [
+        -0.008384323233560935,
+        -0.02840922212479502,
+        -0.022666991539280333,
+        -0.01901144192885069
+      ]
+    },
+    {
+      "lag": 43,
+      "quarters": [
+        -0.0028463463119441155,
+        0.043080041074526856,
+        0.014878250716668479,
+        0.021594924249450864
+      ]
+    }
+  ],
+  "previous_scan": {
+    "ones": 0.5101697004560957,
+    "blocks": 20,
+    "blockChi": 12.359181071906317,
+    "df": 19,
+    "runs": 12156,
+    "expectedRuns": 12164.465998274232,
+    "maxRun": 14,
+    "autocorrelationLagsTested": 1024,
+    "topAutocorrelation": {
+      "lag": 242,
+      "r": -0.02328408097446398,
+      "z": -3.6142864225677944
+    },
+    "periodsTested": 255,
+    "topPeriod": {
+      "period": 47,
+      "z": 2.7702708677732564
+    }
+  },
+  "limitations": "Exploratory analysis of previously reused dataset; scan tests abrupt frequency and transition-rate shifts only. No known timestamps or generator state; distribution-preserving switches may be undetectable."
+}
