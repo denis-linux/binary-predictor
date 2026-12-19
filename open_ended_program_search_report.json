@@ -1,0 +1,96 @@
+{
+  "actual": {
+    "searched": 30000,
+    "train": {
+      "n": 13578,
+      "hits": 7063,
+      "accuracy": 0.5201797024598616
+    },
+    "program": [
+      "or",
+      [
+        "or",
+        [
+          "lag",
+          36
+        ],
+        [
+          "lag",
+          43
+        ]
+      ],
+      [
+        "lag",
+        7
+      ]
+    ],
+    "complexity": 23.66888498426625,
+    "split": [
+      14602,
+      4867,
+      4868
+    ],
+    "validation": {
+      "hits": 2495,
+      "n": 4867,
+      "accuracy": 0.5126361208136428
+    },
+    "test": {
+      "hits": 2478,
+      "n": 4868,
+      "accuracy": 0.5090386195562859
+    },
+    "autonomous": {
+      "hits": 2463,
+      "n": 4868,
+      "accuracy": 0.5059572719802794
+    },
+    "baseline": {
+      "hits": 2465,
+      "n": 4868,
+      "accuracy": 0.506368118323747
+    },
+    "auditWarning": "Previously explored dataset; do not tune using audit results. Future independent data required."
+  },
+  "positiveControl": {
+    "searched": 11000,
+    "train": {
+      "n": 3776,
+      "hits": 3776,
+      "accuracy": 1
+    },
+    "program": [
+      "lag",
+      127
+    ],
+    "complexity": 9,
+    "split": [
+      4800,
+      1600,
+      1600
+    ],
+    "validation": {
+      "hits": 1600,
+      "n": 1600,
+      "accuracy": 1
+    },
+    "test": {
+      "hits": 1600,
+      "n": 1600,
+      "accuracy": 1
+    },
+    "autonomous": {
+      "hits": 1600,
+      "n": 1600,
+      "accuracy": 1
+    },
+    "baseline": {
+      "hits": 805,
+      "n": 1600,
+      "accuracy": 0.503125
+    },
+    "auditWarning": "Previously explored dataset; do not tune using audit results. Future independent data required."
+  },
+  "resumeMatches": true,
+  "limitation": "Exploratory; fixed Boolean grammar, bounded depth and history, no unique source recovery. CLI not executed; core tested."
+}
