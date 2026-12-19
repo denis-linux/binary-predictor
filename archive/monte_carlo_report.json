@@ -1,0 +1,301 @@
+{
+  "input_sha256": "673f323dc9f571e314c4b070898a175f6c9e1fabe6f38f90c8c7db65fcef2d2a",
+  "events": 24337,
+  "fit_events": 6084,
+  "test_events": 18253,
+  "draws_per_context": 1000,
+  "seed": 20261220,
+  "confidence_threshold": 0.95,
+  "training_majority": 1,
+  "models": {
+    "majority": {
+      "events": 18253,
+      "predictions": 18253,
+      "correct": 9316,
+      "coverage_pct": 100.0,
+      "accuracy_pct": 51.03818550375281,
+      "majority_correct_same_mask": 9316,
+      "majority_pct_same_mask": 51.03818550375281,
+      "extra_correct_vs_majority": 0
+    },
+    "fair_monte_carlo": {
+      "events": 18253,
+      "predictions": 18253,
+      "correct": 9217,
+      "coverage_pct": 100.0,
+      "accuracy_pct": 50.495808908124694,
+      "majority_correct_same_mask": 9316,
+      "majority_pct_same_mask": 51.03818550375281,
+      "extra_correct_vs_majority": -99
+    },
+    "ternary_lcg_previous": {
+      "events": 18253,
+      "predictions": 12054,
+      "correct": 6174,
+      "coverage_pct": 66.03845943132636,
+      "accuracy_pct": 51.21951219512195,
+      "majority_correct_same_mask": 6152,
+      "majority_pct_same_mask": 51.03700016592003,
+      "extra_correct_vs_majority": 22
+    }
+  },
+  "context_models": {
+    "0": {
+      "mc_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9316,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 51.03818550375281,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": 0
+      },
+      "exact_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9316,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 51.03818550375281,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": 0
+      },
+      "mc_ternary": {
+        "events": 18253,
+        "predictions": 0,
+        "correct": 0,
+        "coverage_pct": 0.0,
+        "accuracy_pct": null,
+        "majority_correct_same_mask": 0,
+        "majority_pct_same_mask": null,
+        "extra_correct_vs_majority": 0
+      },
+      "exact_ternary": {
+        "events": 18253,
+        "predictions": 0,
+        "correct": 0,
+        "coverage_pct": 0.0,
+        "accuracy_pct": null,
+        "majority_correct_same_mask": 0,
+        "majority_pct_same_mask": null,
+        "extra_correct_vs_majority": 0
+      },
+      "hybrid_lcg_mc": {
+        "events": 18253,
+        "predictions": 12054,
+        "correct": 6174,
+        "coverage_pct": 66.03845943132636,
+        "accuracy_pct": 51.21951219512195,
+        "majority_correct_same_mask": 6152,
+        "majority_pct_same_mask": 51.03700016592003,
+        "extra_correct_vs_majority": 22
+      },
+      "mc_fallback_only": {
+        "events": 18253,
+        "predictions": 0,
+        "correct": 0,
+        "coverage_pct": 0.0,
+        "accuracy_pct": null,
+        "majority_correct_same_mask": 0,
+        "majority_pct_same_mask": null,
+        "extra_correct_vs_majority": 0
+      },
+      "mc_vs_exact_selective_disagreements": 0,
+      "confidence_accepted_contexts": 0
+    },
+    "2": {
+      "mc_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9227,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 50.5505944228346,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": -89
+      },
+      "exact_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9227,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 50.5505944228346,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": -89
+      },
+      "mc_ternary": {
+        "events": 18253,
+        "predictions": 4547,
+        "correct": 2308,
+        "coverage_pct": 24.910973538596394,
+        "accuracy_pct": 50.758742027710575,
+        "majority_correct_same_mask": 2308,
+        "majority_pct_same_mask": 50.758742027710575,
+        "extra_correct_vs_majority": 0
+      },
+      "exact_ternary": {
+        "events": 18253,
+        "predictions": 4547,
+        "correct": 2308,
+        "coverage_pct": 24.910973538596394,
+        "accuracy_pct": 50.758742027710575,
+        "majority_correct_same_mask": 2308,
+        "majority_pct_same_mask": 50.758742027710575,
+        "extra_correct_vs_majority": 0
+      },
+      "hybrid_lcg_mc": {
+        "events": 18253,
+        "predictions": 13558,
+        "correct": 6931,
+        "coverage_pct": 74.27820084369692,
+        "accuracy_pct": 51.12110930815754,
+        "majority_correct_same_mask": 6909,
+        "majority_pct_same_mask": 50.95884348724,
+        "extra_correct_vs_majority": 22
+      },
+      "mc_fallback_only": {
+        "events": 18253,
+        "predictions": 1504,
+        "correct": 757,
+        "coverage_pct": 8.239741412370568,
+        "accuracy_pct": 50.33244680851064,
+        "majority_correct_same_mask": 757,
+        "majority_pct_same_mask": 50.33244680851064,
+        "extra_correct_vs_majority": 0
+      },
+      "mc_vs_exact_selective_disagreements": 0,
+      "confidence_accepted_contexts": 1
+    },
+    "4": {
+      "mc_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9098,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 49.843861283076755,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": -218
+      },
+      "exact_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9098,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 49.843861283076755,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": -218
+      },
+      "mc_ternary": {
+        "events": 18253,
+        "predictions": 2367,
+        "correct": 1183,
+        "coverage_pct": 12.967731331835862,
+        "accuracy_pct": 49.97887621461766,
+        "majority_correct_same_mask": 1183,
+        "majority_pct_same_mask": 49.97887621461766,
+        "extra_correct_vs_majority": 0
+      },
+      "exact_ternary": {
+        "events": 18253,
+        "predictions": 2367,
+        "correct": 1183,
+        "coverage_pct": 12.967731331835862,
+        "accuracy_pct": 49.97887621461766,
+        "majority_correct_same_mask": 1183,
+        "majority_pct_same_mask": 49.97887621461766,
+        "extra_correct_vs_majority": 0
+      },
+      "hybrid_lcg_mc": {
+        "events": 18253,
+        "predictions": 12861,
+        "correct": 6558,
+        "coverage_pct": 70.45965046841616,
+        "accuracy_pct": 50.9913692558899,
+        "majority_correct_same_mask": 6536,
+        "majority_pct_same_mask": 50.82030946271674,
+        "extra_correct_vs_majority": 22
+      },
+      "mc_fallback_only": {
+        "events": 18253,
+        "predictions": 807,
+        "correct": 384,
+        "coverage_pct": 4.421191037089794,
+        "accuracy_pct": 47.58364312267658,
+        "majority_correct_same_mask": 384,
+        "majority_pct_same_mask": 47.58364312267658,
+        "extra_correct_vs_majority": 0
+      },
+      "mc_vs_exact_selective_disagreements": 0,
+      "confidence_accepted_contexts": 2
+    },
+    "8": {
+      "mc_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9106,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 49.88768969484468,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": -210
+      },
+      "exact_binary": {
+        "events": 18253,
+        "predictions": 18253,
+        "correct": 9126,
+        "coverage_pct": 100.0,
+        "accuracy_pct": 49.99726072426451,
+        "majority_correct_same_mask": 9316,
+        "majority_pct_same_mask": 51.03818550375281,
+        "extra_correct_vs_majority": -190
+      },
+      "mc_ternary": {
+        "events": 18253,
+        "predictions": 1724,
+        "correct": 852,
+        "coverage_pct": 9.445022735988605,
+        "accuracy_pct": 49.419953596287705,
+        "majority_correct_same_mask": 875,
+        "majority_pct_same_mask": 50.754060324825986,
+        "extra_correct_vs_majority": -23
+      },
+      "exact_ternary": {
+        "events": 18253,
+        "predictions": 1795,
+        "correct": 883,
+        "coverage_pct": 9.83399989042897,
+        "accuracy_pct": 49.192200557103064,
+        "majority_correct_same_mask": 906,
+        "majority_pct_same_mask": 50.47353760445682,
+        "extra_correct_vs_majority": -23
+      },
+      "hybrid_lcg_mc": {
+        "events": 18253,
+        "predictions": 12632,
+        "correct": 6454,
+        "coverage_pct": 69.2050621815592,
+        "accuracy_pct": 51.09246358454718,
+        "majority_correct_same_mask": 6433,
+        "majority_pct_same_mask": 50.92621912602913,
+        "extra_correct_vs_majority": 21
+      },
+      "mc_fallback_only": {
+        "events": 18253,
+        "predictions": 578,
+        "correct": 280,
+        "coverage_pct": 3.1666027502328387,
+        "accuracy_pct": 48.44290657439446,
+        "majority_correct_same_mask": 281,
+        "majority_pct_same_mask": 48.6159169550173,
+        "extra_correct_vs_majority": -1
+      },
+      "mc_vs_exact_selective_disagreements": 71,
+      "confidence_accepted_contexts": 23
+    }
+  },
+  "note": "Historical replay; test data used in earlier experiments. Conditional models frozen on first 25%; context uses only previous observed labels. No future, odds or profit claims."
+}
