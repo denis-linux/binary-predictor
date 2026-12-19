@@ -437,7 +437,7 @@
       "xorshift": "unsat",
       "xorshift_observed": 33,
       "lcg16_candidates": 0,
-      "lcg16_eliminated_at": 18
+      "lcg16_eliminated_at": 16
     },
     {
       "block": 16,
