@@ -1,0 +1,478 @@
+{
+  "n": 24337,
+  "controls": [
+    {
+      "kind": "xorshift GF2",
+      "status": "sat",
+      "rank": 32,
+      "seed": 12345,
+      "observed": 64,
+      "test_n": 1984,
+      "test_hits": 1984,
+      "seconds": 0.0007933789999583496
+    },
+    {
+      "status": "sat",
+      "model": "((s0 #x3039))",
+      "seconds": 0.54,
+      "kind": "lcg",
+      "width": 16,
+      "a": 25173,
+      "c": 13849,
+      "observed": 64,
+      "seed": 12345,
+      "test_n": 1984,
+      "test_hits": 1984
+    },
+    {
+      "status": "unknown",
+      "model": null,
+      "seconds": 3.473,
+      "kind": "lcg",
+      "width": 32,
+      "a": 1664525,
+      "c": 1013904223,
+      "observed": 64
+    },
+    {
+      "status": "unknown",
+      "model": null,
+      "seconds": 3.026,
+      "kind": "lcg",
+      "width": 32,
+      "a": 1103515245,
+      "c": 12345,
+      "observed": 64
+    },
+    {
+      "status": "sat",
+      "model": "((l0 #x2)\n (l1 #x6)\n (l2 #xa)\n (tt #x96))",
+      "seconds": 0.049,
+      "lags": 3,
+      "history": 16,
+      "observed": 512,
+      "recovered_lags": [
+        3,
+        7,
+        11
+      ],
+      "truth_table": 150,
+      "test_n": 1520,
+      "test_hits": 1520
+    },
+    {
+      "status": "sat",
+      "model": "((a #x6d)\n (c #x9f)\n (s0 #x45))",
+      "seconds": 1.35,
+      "kind": "unknown LCG",
+      "width": 8,
+      "observed": 64,
+      "parameters": {
+        "a": 109,
+        "c": 159,
+        "s0": 69
+      },
+      "test_n": 1984,
+      "test_hits": 1968
+    },
+    {
+      "status": "unknown",
+      "model": null,
+      "seconds": 5.023,
+      "kind": "unknown LCG",
+      "width": 12,
+      "observed": 64
+    }
+  ],
+  "actual": [
+    {
+      "kind": "xorshift GF2",
+      "status": "unsat",
+      "observed": 36,
+      "rank": 32,
+      "seconds": 9.515400000736918e-05
+    },
+    {
+      "status": "unsat",
+      "model": null,
+      "seconds": 0.545,
+      "kind": "lcg",
+      "width": 16,
+      "a": 25173,
+      "c": 13849,
+      "observed": 64
+    },
+    {
+      "status": "unknown",
+      "model": null,
+      "seconds": 3.027,
+      "kind": "lcg",
+      "width": 32,
+      "a": 1664525,
+      "c": 1013904223,
+      "observed": 64
+    },
+    {
+      "status": "unknown",
+      "model": null,
+      "seconds": 3.031,
+      "kind": "lcg",
+      "width": 32,
+      "a": 1103515245,
+      "c": 12345,
+      "observed": 64
+    },
+    {
+      "status": "unsat",
+      "model": null,
+      "seconds": 0.008,
+      "lags": 2,
+      "history": 16,
+      "observed": 512
+    },
+    {
+      "status": "unsat",
+      "model": null,
+      "seconds": 0.008,
+      "lags": 3,
+      "history": 16,
+      "observed": 512
+    },
+    {
+      "status": "unsat",
+      "model": null,
+      "seconds": 0.009,
+      "lags": 4,
+      "history": 16,
+      "observed": 512
+    },
+    {
+      "status": "unsat",
+      "model": null,
+      "seconds": 0.011,
+      "lags": 5,
+      "history": 16,
+      "observed": 512
+    },
+    {
+      "status": "unsat",
+      "model": null,
+      "seconds": 2.548,
+      "kind": "unknown LCG",
+      "width": 8,
+      "observed": 64
+    },
+    {
+      "status": "unknown",
+      "model": null,
+      "seconds": 5.023,
+      "kind": "unknown LCG",
+      "width": 12,
+      "observed": 64
+    }
+  ],
+  "context_conflicts": [
+    {
+      "history": 1,
+      "conflicts": 12155,
+      "contexts": 2
+    },
+    {
+      "history": 2,
+      "conflicts": 12331,
+      "contexts": 4
+    },
+    {
+      "history": 3,
+      "conflicts": 12181,
+      "contexts": 8
+    },
+    {
+      "history": 4,
+      "conflicts": 12168,
+      "contexts": 16
+    },
+    {
+      "history": 5,
+      "conflicts": 12054,
+      "contexts": 32
+    },
+    {
+      "history": 6,
+      "conflicts": 12066,
+      "contexts": 64
+    },
+    {
+      "history": 7,
+      "conflicts": 12082,
+      "contexts": 128
+    },
+    {
+      "history": 8,
+      "conflicts": 11964,
+      "contexts": 256
+    },
+    {
+      "history": 9,
+      "conflicts": 11938,
+      "contexts": 512
+    },
+    {
+      "history": 10,
+      "conflicts": 11679,
+      "contexts": 1024
+    },
+    {
+      "history": 11,
+      "conflicts": 11129,
+      "contexts": 2048
+    },
+    {
+      "history": 12,
+      "conflicts": 10099,
+      "contexts": 4090
+    },
+    {
+      "history": 13,
+      "conflicts": 8306,
+      "contexts": 7794
+    },
+    {
+      "history": 14,
+      "conflicts": 5815,
+      "contexts": 12749
+    },
+    {
+      "history": 15,
+      "conflicts": 3486,
+      "contexts": 17266
+    },
+    {
+      "history": 16,
+      "conflicts": 1943,
+      "contexts": 20364
+    },
+    {
+      "history": 17,
+      "conflicts": 1038,
+      "contexts": 22190
+    },
+    {
+      "history": 18,
+      "conflicts": 542,
+      "contexts": 23198
+    },
+    {
+      "history": 19,
+      "conflicts": 278,
+      "contexts": 23732
+    },
+    {
+      "history": 20,
+      "conflicts": 152,
+      "contexts": 24006
+    },
+    {
+      "history": 21,
+      "conflicts": 70,
+      "contexts": 24155
+    },
+    {
+      "history": 22,
+      "conflicts": 36,
+      "contexts": 24224
+    },
+    {
+      "history": 23,
+      "conflicts": 20,
+      "contexts": 24259
+    },
+    {
+      "history": 24,
+      "conflicts": 14,
+      "contexts": 24278
+    },
+    {
+      "history": 25,
+      "conflicts": 8,
+      "contexts": 24291
+    },
+    {
+      "history": 26,
+      "conflicts": 5,
+      "contexts": 24298
+    },
+    {
+      "history": 27,
+      "conflicts": 4,
+      "contexts": 24302
+    },
+    {
+      "history": 28,
+      "conflicts": 2,
+      "contexts": 24305
+    },
+    {
+      "history": 29,
+      "conflicts": 2,
+      "contexts": 24306
+    },
+    {
+      "history": 30,
+      "conflicts": 0,
+      "contexts": 24307
+    },
+    {
+      "history": 31,
+      "conflicts": 0,
+      "contexts": 24306
+    },
+    {
+      "history": 32,
+      "conflicts": 0,
+      "contexts": 24305
+    }
+  ],
+  "block_checks": [
+    {
+      "block": 1,
+      "xorshift": "unsat",
+      "xorshift_observed": 36,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 22
+    },
+    {
+      "block": 2,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 15
+    },
+    {
+      "block": 3,
+      "xorshift": "unsat",
+      "xorshift_observed": 34,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 17
+    },
+    {
+      "block": 4,
+      "xorshift": "unsat",
+      "xorshift_observed": 34,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 17
+    },
+    {
+      "block": 5,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 20
+    },
+    {
+      "block": 6,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 7,
+      "xorshift": "unsat",
+      "xorshift_observed": 34,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 17
+    },
+    {
+      "block": 8,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 9,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 10,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 11,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 16
+    },
+    {
+      "block": 12,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 14
+    },
+    {
+      "block": 13,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 14,
+      "xorshift": "unsat",
+      "xorshift_observed": 35,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 16
+    },
+    {
+      "block": 15,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 16,
+      "xorshift": "unsat",
+      "xorshift_observed": 37,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 17,
+      "xorshift": "unsat",
+      "xorshift_observed": 34,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 17
+    },
+    {
+      "block": 18,
+      "xorshift": "unsat",
+      "xorshift_observed": 33,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 18
+    },
+    {
+      "block": 19,
+      "xorshift": "unsat",
+      "xorshift_observed": 36,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 17
+    },
+    {
+      "block": 20,
+      "xorshift": "unsat",
+      "xorshift_observed": 34,
+      "lcg16_candidates": 0,
+      "lcg16_eliminated_at": 19
+    }
+  ]
+}
