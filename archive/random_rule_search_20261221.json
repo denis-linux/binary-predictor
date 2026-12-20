@@ -1,0 +1,242 @@
+{
+  "events": 24337,
+  "ones": 12416,
+  "split": {
+    "warmup": 128,
+    "train_end": 12168,
+    "validation_end": 18252,
+    "test_end": 24337
+  },
+  "seed": 20261221,
+  "candidates": 4096,
+  "finalists": 64,
+  "baseline": {
+    "majority": {
+      "train": {
+        "correct": 6107,
+        "n": 12040,
+        "accuracy_pct": 50.722591362126245
+      },
+      "validation": {
+        "correct": 3146,
+        "n": 6084,
+        "accuracy_pct": 51.70940170940171
+      },
+      "test": {
+        "correct": 3092,
+        "n": 6085,
+        "accuracy_pct": 50.813475760065735
+      }
+    },
+    "last_bit": {
+      "train": {
+        "correct": 5969,
+        "n": 12040,
+        "accuracy_pct": 49.57641196013289
+      },
+      "validation": {
+        "correct": 3073,
+        "n": 6084,
+        "accuracy_pct": 50.509533201840895
+      },
+      "test": {
+        "correct": 3073,
+        "n": 6085,
+        "accuracy_pct": 50.501232539030404
+      }
+    },
+    "markov_1": {
+      "train": {
+        "correct": 6107,
+        "n": 12040,
+        "accuracy_pct": 50.722591362126245
+      },
+      "validation": {
+        "correct": 3146,
+        "n": 6084,
+        "accuracy_pct": 51.70940170940171
+      },
+      "test": {
+        "correct": 3092,
+        "n": 6085,
+        "accuracy_pct": 50.813475760065735
+      }
+    },
+    "markov_2": {
+      "train": {
+        "correct": 6117,
+        "n": 12040,
+        "accuracy_pct": 50.80564784053156
+      },
+      "validation": {
+        "correct": 3036,
+        "n": 6084,
+        "accuracy_pct": 49.90138067061144
+      },
+      "test": {
+        "correct": 3042,
+        "n": 6085,
+        "accuracy_pct": 49.99178307313065
+      }
+    },
+    "markov_3": {
+      "train": {
+        "correct": 6130,
+        "n": 12040,
+        "accuracy_pct": 50.91362126245847
+      },
+      "validation": {
+        "correct": 3100,
+        "n": 6084,
+        "accuracy_pct": 50.953320184089414
+      },
+      "test": {
+        "correct": 3072,
+        "n": 6085,
+        "accuracy_pct": 50.4847986852917
+      }
+    },
+    "markov_4": {
+      "train": {
+        "correct": 6168,
+        "n": 12040,
+        "accuracy_pct": 51.22923588039867
+      },
+      "validation": {
+        "correct": 3044,
+        "n": 6084,
+        "accuracy_pct": 50.032873109796185
+      },
+      "test": {
+        "correct": 3080,
+        "n": 6085,
+        "accuracy_pct": 50.61626951520132
+      }
+    },
+    "markov_6": {
+      "train": {
+        "correct": 6346,
+        "n": 12040,
+        "accuracy_pct": 52.70764119601329
+      },
+      "validation": {
+        "correct": 3004,
+        "n": 6084,
+        "accuracy_pct": 49.37541091387245
+      },
+      "test": {
+        "correct": 3063,
+        "n": 6085,
+        "accuracy_pct": 50.33689400164339
+      }
+    },
+    "markov_8": {
+      "train": {
+        "correct": 6639,
+        "n": 12040,
+        "accuracy_pct": 55.14119601328904
+      },
+      "validation": {
+        "correct": 3042,
+        "n": 6084,
+        "accuracy_pct": 50
+      },
+      "test": {
+        "correct": 3044,
+        "n": 6085,
+        "accuracy_pct": 50.024650780608056
+      }
+    }
+  },
+  "random_bits": {
+    "seed": 1156160976,
+    "train": {
+      "correct": 6232,
+      "n": 12040,
+      "accuracy_pct": 51.76079734219269
+    },
+    "validation": {
+      "correct": 3072,
+      "n": 6084,
+      "accuracy_pct": 50.4930966469428
+    },
+    "test": {
+      "correct": 3063,
+      "n": 6085,
+      "accuracy_pct": 50.33689400164339
+    }
+  },
+  "random_rule": {
+    "rule": {
+      "lags": [
+        51,
+        93,
+        117
+      ],
+      "table": 244,
+      "train_correct": 6161,
+      "validation_correct": 3185
+    },
+    "train": {
+      "correct": 6161,
+      "n": 12040,
+      "accuracy_pct": 51.17109634551495
+    },
+    "validation": {
+      "correct": 3185,
+      "n": 6084,
+      "accuracy_pct": 52.35042735042735
+    },
+    "test": {
+      "correct": 3043,
+      "n": 6085,
+      "accuracy_pct": 50.00821692686935
+    }
+  },
+  "train_only_rule": {
+    "rule": {
+      "lags": [
+        77,
+        106,
+        125
+      ],
+      "table": 103,
+      "train_correct": 6251,
+      "validation_correct": 3148
+    },
+    "train": {
+      "correct": 6251,
+      "n": 12040,
+      "accuracy_pct": 51.91860465116279
+    },
+    "validation": {
+      "correct": 3148,
+      "n": 6084,
+      "accuracy_pct": 51.742274819197895
+    },
+    "test": {
+      "correct": 3070,
+      "n": 6085,
+      "accuracy_pct": 50.4519309778143
+    }
+  },
+  "ensemble_top15": {
+    "train": {
+      "correct": 6279,
+      "n": 12040,
+      "accuracy_pct": 52.151162790697676
+    },
+    "validation": {
+      "correct": 3194,
+      "n": 6084,
+      "accuracy_pct": 52.49835634451019
+    },
+    "test": {
+      "correct": 3070,
+      "n": 6085,
+      "accuracy_pct": 50.4519309778143
+    }
+  },
+  "note": "Historical replay on previously studied series, not fresh prospective evidence. Final test not used by this run's selection. Candidate pool and split chosen for exploratory pilot.",
+  "source_blob_sha": "f4f8b1ad7a58089ff89dea86155bfdd900cd39c7"
+}
