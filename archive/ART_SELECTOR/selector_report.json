@@ -1,0 +1,421 @@
+{
+  "version": "ART/SELECT-1",
+  "n": 24337,
+  "sha256": "673f323dc9f571e314c4b070898a175f6c9e1fabe6f38f90c8c7db65fcef2d2a",
+  "split": [
+    14602,
+    4867,
+    4868
+  ],
+  "warmup": 4608,
+  "max_lag": 2048,
+  "seed": 20261221,
+  "generated_by_family": {
+    "baseline": 1,
+    "repeat": 2048,
+    "inverse": 2048,
+    "mirror": 2047,
+    "mirror_inverse": 2047,
+    "periodic_phase": 255,
+    "markov": 8,
+    "ART1": 15,
+    "ART2": 15,
+    "ART1_ensemble": 4,
+    "ART2_ensemble": 4,
+    "random_boolean": 3491,
+    "random_ensemble": 3,
+    "adaptive_mirror": 18,
+    "ART3": 18
+  },
+  "candidate_count": 12022,
+  "selection": "Top 24 per family on train, then best validation net correct-minus-wrong; test not used for ranking. Abstention utility 0.5.",
+  "selected": {
+    "family": "ART3",
+    "rule": "window=32,step=16,abstain=True",
+    "validation": {
+      "correct": 2520,
+      "answered": 4835,
+      "total": 4867,
+      "accuracy": 0.5211995863495347,
+      "coverage": 0.993425107869324,
+      "majority_same_mask": 0.5116856256463288,
+      "utility": 0.5210602013560715
+    },
+    "test": {
+      "correct": 2387,
+      "answered": 4772,
+      "total": 4868,
+      "accuracy": 0.5002095557418273,
+      "coverage": 0.9802793755135579,
+      "majority_same_mask": 0.5056580050293378,
+      "utility": 0.5002054231717338
+    }
+  },
+  "baseline_test": {
+    "correct": 2465,
+    "answered": 4868,
+    "total": 4868,
+    "accuracy": 0.506368118323747,
+    "coverage": 1.0,
+    "majority_same_mask": 0.506368118323747,
+    "utility": 0.506368118323747
+  },
+  "passed_screen": false,
+  "next_raw": "1",
+  "next_answer": "НЕ ЗНАЮ",
+  "family_winners": [
+    {
+      "family": "ART3",
+      "rule": "window=32,step=16,abstain=True",
+      "validation": {
+        "correct": 2520,
+        "answered": 4835,
+        "total": 4867,
+        "accuracy": 0.5211995863495347,
+        "coverage": 0.993425107869324,
+        "majority_same_mask": 0.5116856256463288,
+        "utility": 0.5210602013560715
+      },
+      "test": {
+        "correct": 2387,
+        "answered": 4772,
+        "total": 4868,
+        "accuracy": 0.5002095557418273,
+        "coverage": 0.9802793755135579,
+        "majority_same_mask": 0.5056580050293378,
+        "utility": 0.5002054231717338
+      }
+    },
+    {
+      "family": "random_boolean",
+      "rule": "lags=(62, 99),table=7",
+      "validation": {
+        "correct": 2524,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.518594616807068,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.518594616807068
+      },
+      "test": {
+        "correct": 2432,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.49958915365653245,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.49958915365653245
+      }
+    },
+    {
+      "family": "repeat",
+      "rule": "lag=43",
+      "validation": {
+        "correct": 2517,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5171563591534827,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5171563591534827
+      },
+      "test": {
+        "correct": 2457,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.5047247329498767,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.5047247329498767
+      }
+    },
+    {
+      "family": "periodic_phase",
+      "rule": "period=213",
+      "validation": {
+        "correct": 2515,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5167454283953153,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5167454283953153
+      },
+      "test": {
+        "correct": 2488,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.5110928512736237,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.5110928512736237
+      }
+    },
+    {
+      "family": "mirror_inverse",
+      "rule": "block=1947 inverse",
+      "validation": {
+        "correct": 2510,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5157181014998973,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5157181014998973
+      },
+      "test": {
+        "correct": 2480,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.5094494658997535,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.5094494658997535
+      }
+    },
+    {
+      "family": "inverse",
+      "rule": "lag=1320 inverse",
+      "validation": {
+        "correct": 2499,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5134579823299774,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5134579823299774
+      },
+      "test": {
+        "correct": 2422,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.49753492193919474,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.49753492193919474
+      }
+    },
+    {
+      "family": "ART1",
+      "rule": "lags=[4, 27, 52, 83],table=65280",
+      "validation": {
+        "correct": 2495,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5126361208136428,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5126361208136428
+      },
+      "test": {
+        "correct": 2405,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.4940427280197206,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.4940427280197206
+      }
+    },
+    {
+      "family": "ART2",
+      "rule": "lags=[22, 53, 88, 119],table=32768 inverse",
+      "validation": {
+        "correct": 2491,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5118142592973084,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5118142592973084
+      },
+      "test": {
+        "correct": 2481,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.5096548890714873,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.5096548890714873
+      }
+    },
+    {
+      "family": "baseline",
+      "rule": "always 1",
+      "validation": {
+        "correct": 2488,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5111978631600576,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5111978631600576
+      },
+      "test": {
+        "correct": 2465,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.506368118323747,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.506368118323747
+      }
+    },
+    {
+      "family": "markov",
+      "rule": "order=1",
+      "validation": {
+        "correct": 2488,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5111978631600576,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5111978631600576
+      },
+      "test": {
+        "correct": 2465,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.506368118323747,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.506368118323747
+      }
+    },
+    {
+      "family": "ART2_ensemble",
+      "rule": "15 rules, threshold=10 inverse",
+      "validation": {
+        "correct": 1752,
+        "answered": 3404,
+        "total": 4867,
+        "accuracy": 0.5146886016451234,
+        "coverage": 0.6994041504006575,
+        "majority_same_mask": 0.5105757931844889,
+        "utility": 0.5102732689541812
+      },
+      "test": {
+        "correct": 1761,
+        "answered": 3476,
+        "total": 4868,
+        "accuracy": 0.5066168009205984,
+        "coverage": 0.7140509449465899,
+        "majority_same_mask": 0.507192174913694,
+        "utility": 0.5047247329498767
+      }
+    },
+    {
+      "family": "mirror",
+      "rule": "block=1699",
+      "validation": {
+        "correct": 2479,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5093486747483049,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5093486747483049
+      },
+      "test": {
+        "correct": 2443,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.501848808545604,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.501848808545604
+      }
+    },
+    {
+      "family": "random_ensemble",
+      "rule": "15 rules threshold=8",
+      "validation": {
+        "correct": 2474,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5083213478528867,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5083213478528867
+      },
+      "test": {
+        "correct": 2450,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.5032867707477403,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.5032867707477403
+      }
+    },
+    {
+      "family": "adaptive_mirror",
+      "rule": "window=128,step=1,abstain=False",
+      "validation": {
+        "correct": 2471,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5077049517156359,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5077049517156359
+      },
+      "test": {
+        "correct": 2405,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.4940427280197206,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.4940427280197206
+      }
+    },
+    {
+      "family": "control",
+      "rule": "seeded random bits",
+      "validation": {
+        "correct": 2448,
+        "answered": 4867,
+        "total": 4867,
+        "accuracy": 0.5029792479967126,
+        "coverage": 1.0,
+        "majority_same_mask": 0.5111978631600576,
+        "utility": 0.5029792479967126
+      },
+      "test": {
+        "correct": 2406,
+        "answered": 4868,
+        "total": 4868,
+        "accuracy": 0.4942481511914544,
+        "coverage": 1.0,
+        "majority_same_mask": 0.506368118323747,
+        "utility": 0.4942481511914544
+      }
+    },
+    {
+      "family": "ART1_ensemble",
+      "rule": "15 rules, threshold=12",
+      "validation": {
+        "correct": 684,
+        "answered": 1358,
+        "total": 4867,
+        "accuracy": 0.5036818851251841,
+        "coverage": 0.27902198479556195,
+        "majority_same_mask": 0.4963181148748159,
+        "utility": 0.5010273268954181
+      },
+      "test": {
+        "correct": 706,
+        "answered": 1423,
+        "total": 4868,
+        "accuracy": 0.4961349262122277,
+        "coverage": 0.29231717337715696,
+        "majority_same_mask": 0.5031623330990864,
+        "utility": 0.49887017255546423
+      }
+    }
+  ],
+  "limitations": "Previously studied data are not an independent prospective test. Pass is a descriptive gate, not statistical proof. No future inputs. ART/M1 only in separate reconstruction mode; full palette extraction and Z3 key recovery not run."
+}
